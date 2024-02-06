@@ -10,15 +10,15 @@
 
   * Commonly used placeholders include:
 
-1. <type>:
+1. type:
           Represents the type of the commit, indicating its    purpose or category (e.g., feat, fix, docs).
-1. <scope>:
+1. scope:
           Specifies the scope or module of the project where the changes occurred.
-1. <subject>:
+1. subject:
           Provides a concise description of the changes introduced in the commit.
-1. <body>:
+1. body:
           Optionally provides a more detailed description of the changes, explaining the reasoning behind them.
-1. <footer>:
+1. footer:
           Typically used for metadata, references to issues, breaking changes, or other supplementary information.
  
  * The commit message should be structured as follows: 
